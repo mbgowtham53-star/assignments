@@ -1,0 +1,152 @@
+Assignment 1:
+Create a directory structure for a project:
+Add a main directory called project, with subdirectories for documentation, source code, and
+logs.
+Create a file for documentation in the appropriate folder and another for source code in its
+respective folder. Write some sample text into each file.
+Modify permissions to ensure:
+The source code folder is accessible to all users with full permissions.
+The logs folder does not allow write access for others.
+Move and copy files:
+Copy the documentation file to the source code folder.
+Move the source code file to the logs folder.
+Display the contents of the main directory, sorted by the time of modification, and include
+detailed information.
+----------------------------------------
+Assignment 2:
+Create a text file containing at least 15 lines of random text.
+Determine:
+The total number of lines and words in the file.
+The number of lines starting with the letter A.
+The number of lines that do not contain the word error.
+Extract specific sections of the file:
+Display the first five lines.
+Display the last five lines.
+Use sorting and filtering:
+Sort the first five lines of the file alphabetically.
+Count the number of unique lines in the file.
+
+I want this to be completed by monday qa session
+
+
+Assignment 3:
+Analyze the disk usage of the current directory and identify the available disk space.
+Display a list of all currently running processes.
+Identify a specific process by its name or ID and terminate it.
+Search the current directory for:
+All files with a specific extension.
+Files modified within the last 90 days.
+Directories that are empty.
+Find all empty directories and delete them in one step.
+Check the last 10 entries of a system log file.
+
+
+Assignment 4:
+Create multiple files with different names and extensions in a folder.
+Locate all files in the folder that match a specific pattern in their names.
+Identify and list all files modified more than 90 days ago.
+Create a hard link to one file and a soft link to another. Verify that the links have been created correctly.
+Search for large files in the directory (e.g., larger than 1 MB) and delete them.
+Verify the differences in behavior between hard and soft links by listing the inode numbers of the linked files.
+
+
+
+
+Assignment 5: 
+Create a file with some sample content. Add additional lines of text to the file without overwriting the existing content.
+Modify the file to replace occurrences of a specific word with another word.
+Extract specific columns from the file if it contains tabular data. For instance, display only the second column.
+Identify lines in the file that begin with a specific pattern, such as a number or letter.
+Remove duplicate lines from the file and sort them alphabetically.
+Identify the largest files in the directory and list the top five in descending order of size.
+Combine multiple utilities to extract the names of files with a particular extension in a folder and display only their names.
+
+Assignment 6: 
+Create a structure with folders and files containing random data.
+Search for all files within a specific folder structure that were modified in the last 90 days.
+Modify file permissions:
+Make a folder readable, writable, and executable by everyone.
+Restrict a file to only be editable by the owner.
+List the contents of the main folder sorted by modification time and display only specific columns of metadata (e.g., file owner and group).
+Monitor active processes on the system and terminate one by identifying it based on its resource usage.
+
+
+
+
+Assignment 19/07
+Create a structure with folders and files containing random data.
+Search for all files within a specific folder structure that were modified in the last 90 days.
+Modify file permissions:
+Make a folder readable, writable, and executable by everyone.
+Restrict a file to only be editable by the owner.
+List the contents of the main folder sorted by modification time and display only specific columns of metadata (e.g., file owner and group).
+Monitor active processes on the system and terminate one by identifying it based on its resource usage.
+Assignment should be completed before monday qa session
+
+
+Assignment 21/07
+Configure a Linux system by modifying .bashrc to set permanent environment variables, aliases, and a custom prompt that loads automatically on every new session.
+create a .env file with key-value pairs, load it into the session
+Additionally, manage system services using systemctl (start, stop, enable, check status), check service logs using journalctl, and document each command and output in a report.
+
+while submitting the form just mention "Assignment 21/07" as assignment title
+
+
+Assignment 24/07
+Write a script to create a directory structure for a project and populate it with files.
+Automate the generation of daily log files, appending the current date to their names.
+Write a script to search for files matching a pattern and move them to a specific folder.
+Automate the backup of a directory, including only files modified in the last 24 hours.
+Create a script to monitor a specific file and notify the user when it is modified.
+
+submit before saturday qa session
+while submitting the form just mention "Assignment 24/07" as assignment title and batch as "july"
+
+
+Assignment 29/07
+
+1. Create a Bash script that takes a URL as input and checks if the website is up or down using the curl command. 
+   The script should print "Website is up" if the HTTP response is 200, and "Website is down" otherwise.   
+2. Write a Bash script that compresses all files in a directory (excluding subdirectories) into a single tar.gz file.
+completes this assignment before tomorrow qa session
+
+
+
+Assignment 02/08
+1.Write a Bash script that searches for all files with a specific extension (e.g., .txt)
+      - Copy then to a separate folder call backup with the file and directory name appended with backup
+2.Create a Bash script that monitors the CPU and memory usage of a server and sends an alert if the usage exceeds a certain threshold. 
+    The script should also log the usage details with timestamp.
+
+Upload the above assignment before monday qa session
+
+
+* Assignment 09/08*
+Task 1: Create a new branch, make some changes, commit them, and merge it back into
+the main branch.
+
+Task 2:- Task: Create a merge conflict intentionally by editing the same part of a file in two
+branches and resolve it manually
+
+Complete this before monday qa session
+
+Assignment 12/08
+Task 1 : Create a feature branch from main, make a few commits, and then rebase it onto an updated main branch.
+Task 2 : Make a mistake in a commit and use git revert to undo the changes without deleting commit history.
+Task3 : Pick a specific commit from another branch and apply it to your current branch.
+
+Complete this by Thursday qa session
+
+
+Assignment 18/08
+1) Create a free style job build deploy and test 
+2) Connect Jenkins to a GitHub repository and trigger a build when code is pushed.
+
+To be submitted before Wednesday qa session
+
+
+Assignment 22/08
+Learn about sonarqube, 
+Set up a Jenkins pipeline to check code quality using SonarQube also share the screenshot of report and view the pipeline visually using Blue Ocean plugin
+
+I need this to be completed before Monday QA session.
